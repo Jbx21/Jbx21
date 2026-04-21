@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hola, soy Jhon
 
-<!--
-**Jbx21/Jbx21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Construyendo cosas con código. Apasionado por el desarrollo web y la automatización.
 
-Here are some ideas to get you started:
+#### Sobre mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Exploro el mundo del desarrollo web, la IA y la automatización. Me gusta construir proyectos pequeños y útiles, y siempre estoy aprendiendo algo nuevo.
+
+#### Tecnologías que uso
+
+HTML, CSS, JavaScript, Git, GitHub y VS Code.
+
+#### Contacto
+
+GitHub: [@Jbx21](https://github.com/Jbx21)
+
+Gracias por visitar mi perfil.
